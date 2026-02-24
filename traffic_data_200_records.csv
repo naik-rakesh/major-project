@@ -1,0 +1,201 @@
+Date,Time,Location,Volume,Temperature,Humidity,Conditions,DayOfWeek,Month,Events,Speed,Occupancy,DayNight,PublicHoliday
+2022-01-01,00:00,Madhapur,1130,20,64,Fog,Saturday,January,No Events,54,0.81,Night,Yes
+2022-01-01,00:15,Kukatpally,1203,27,60,Clear,Saturday,January,No Events,64,0.76,Night,Yes
+2022-01-01,00:30,Tolichowki,1184,29,66,Clear,Saturday,January,Festival,50,0.79,Night,Yes
+2022-01-01,00:45,Kukatpally,1184,27,59,Sunny,Saturday,January,Sport Event,60,0.71,Night,Yes
+2022-01-01,01:00,LB Nagar,1242,22,64,Cloudy,Saturday,January,No Events,54,0.73,Night,Yes
+2022-01-01,01:15,Madhapur,1116,30,73,Clear,Saturday,January,No Events,58,0.76,Night,Yes
+2022-01-01,01:30,Gachibowli,1116,26,61,Clear,Saturday,January,No Events,60,0.73,Night,Yes
+2022-01-01,01:45,Madhapur,1205,30,59,Rainy,Saturday,January,No Events,61,0.79,Night,Yes
+2022-01-01,02:00,Tolichowki,1079,27,72,Fog,Saturday,January,No Events,51,0.79,Night,Yes
+2022-01-01,02:15,Koti,1054,28,75,Fog,Saturday,January,No Events,51,0.81,Night,Yes
+2022-01-01,02:30,Ameerpet,1166,20,55,Rainy,Saturday,January,No Events,63,0.67,Night,Yes
+2022-01-01,02:45,Gachibowli,1239,26,75,Fog,Saturday,January,No Events,58,0.7,Night,Yes
+2022-01-01,03:00,Begumpet,1105,26,55,Sunny,Saturday,January,No Events,61,0.67,Night,Yes
+2022-01-01,03:15,Miyapur,1232,26,60,Fog,Saturday,January,No Events,54,0.75,Night,Yes
+2022-01-01,03:30,Koti,1149,30,69,Fog,Saturday,January,No Events,58,0.75,Night,Yes
+2022-01-01,03:45,Mehdipatnam,1144,28,64,Sunny,Saturday,January,No Events,53,0.84,Night,Yes
+2022-01-01,04:00,Gachibowli,1174,24,56,Fog,Saturday,January,No Events,56,0.77,Night,Yes
+2022-01-01,04:15,Begumpet,1191,21,66,Fog,Saturday,January,No Events,64,0.66,Night,Yes
+2022-01-01,04:30,LB Nagar,1112,29,74,Clear,Saturday,January,No Events,65,0.8,Night,Yes
+2022-01-01,04:45,Kukatpally,1199,30,69,Sunny,Saturday,January,Sport Event,50,0.66,Night,Yes
+2022-01-01,05:00,Tolichowki,1174,25,64,Fog,Saturday,January,Sport Event,52,0.76,Night,Yes
+2022-01-01,05:15,Tolichowki,1208,28,75,Fog,Saturday,January,Festival,52,0.74,Night,Yes
+2022-01-01,05:30,Begumpet,1156,30,62,Rainy,Saturday,January,No Events,61,0.73,Night,Yes
+2022-01-01,05:45,Miyapur,1189,27,58,Cloudy,Saturday,January,No Events,50,0.7,Night,Yes
+2022-01-01,06:00,Hitech City,1085,27,71,Fog,Saturday,January,No Events,59,0.76,Day,Yes
+2022-01-01,06:15,Hitech City,1131,21,74,Fog,Saturday,January,Sport Event,60,0.72,Day,Yes
+2022-01-01,06:30,Hitech City,1111,30,59,Fog,Saturday,January,Parade,59,0.81,Day,Yes
+2022-01-01,06:45,Kukatpally,1197,20,58,Fog,Saturday,January,Festival,65,0.73,Day,Yes
+2022-01-01,07:00,Miyapur,1240,20,58,Clear,Saturday,January,No Events,58,0.8,Day,Yes
+2022-01-01,07:15,Koti,1159,22,57,Rainy,Saturday,January,No Events,64,0.72,Day,Yes
+2022-01-01,07:30,Banjara Hills,1135,25,67,Sunny,Saturday,January,No Events,51,0.72,Day,Yes
+2022-01-01,07:45,Miyapur,1238,30,65,Sunny,Saturday,January,No Events,55,0.77,Day,Yes
+2022-01-01,08:00,Ameerpet,1138,30,63,Cloudy,Saturday,January,Concert,50,0.79,Day,Yes
+2022-01-01,08:15,Tolichowki,1180,27,72,Cloudy,Saturday,January,No Events,55,0.79,Day,Yes
+2022-01-01,08:30,Begumpet,1208,28,67,Rainy,Saturday,January,No Events,55,0.75,Day,Yes
+2022-01-01,08:45,Ameerpet,1193,24,70,Fog,Saturday,January,No Events,53,0.84,Day,Yes
+2022-01-01,09:00,Gachibowli,1219,24,60,Rainy,Saturday,January,No Events,54,0.78,Day,Yes
+2022-01-01,09:15,Gachibowli,1168,30,63,Cloudy,Saturday,January,No Events,54,0.71,Day,Yes
+2022-01-01,09:30,Kukatpally,1215,26,75,Cloudy,Saturday,January,No Events,62,0.85,Day,Yes
+2022-01-01,09:45,Banjara Hills,1158,24,71,Clear,Saturday,January,No Events,64,0.76,Day,Yes
+2022-01-01,10:00,Madhapur,1055,23,74,Rainy,Saturday,January,Sport Event,53,0.7,Day,Yes
+2022-01-01,10:15,Begumpet,1181,24,56,Fog,Saturday,January,Festival,52,0.71,Day,Yes
+2022-01-01,10:30,Hitech City,1219,24,64,Rainy,Saturday,January,No Events,64,0.84,Day,Yes
+2022-01-01,10:45,LB Nagar,1071,26,59,Rainy,Saturday,January,No Events,63,0.71,Day,Yes
+2022-01-01,11:00,Jubilee Hills,1225,28,69,Fog,Saturday,January,Parade,57,0.76,Day,Yes
+2022-01-01,11:15,Banjara Hills,1131,25,61,Sunny,Saturday,January,Sport Event,53,0.72,Day,Yes
+2022-01-01,11:30,Begumpet,1126,28,59,Rainy,Saturday,January,No Events,61,0.83,Day,Yes
+2022-01-01,11:45,Banjara Hills,1218,23,71,Cloudy,Saturday,January,Festival,59,0.79,Day,Yes
+2022-01-01,12:00,Kukatpally,1183,25,61,Rainy,Saturday,January,No Events,65,0.82,Day,Yes
+2022-01-01,12:15,Kukatpally,1106,26,60,Cloudy,Saturday,January,No Events,52,0.71,Day,Yes
+2022-01-01,12:30,Gachibowli,1082,22,66,Sunny,Saturday,January,No Events,60,0.78,Day,Yes
+2022-01-01,12:45,Tolichowki,1132,24,57,Rainy,Saturday,January,No Events,62,0.66,Day,Yes
+2022-01-01,13:00,Koti,1075,26,64,Fog,Saturday,January,No Events,50,0.82,Day,Yes
+2022-01-01,13:15,Jubilee Hills,1062,27,58,Cloudy,Saturday,January,No Events,65,0.78,Day,Yes
+2022-01-01,13:30,Mehdipatnam,1109,20,66,Rainy,Saturday,January,Concert,51,0.68,Day,Yes
+2022-01-01,13:45,Tolichowki,1226,20,58,Fog,Saturday,January,No Events,50,0.84,Day,Yes
+2022-01-01,14:00,Banjara Hills,1209,29,75,Fog,Saturday,January,No Events,59,0.71,Day,Yes
+2022-01-01,14:15,Madhapur,1231,30,62,Sunny,Saturday,January,No Events,56,0.82,Day,Yes
+2022-01-01,14:30,Kondapur,1237,22,66,Fog,Saturday,January,No Events,54,0.65,Day,Yes
+2022-01-01,14:45,Miyapur,1099,24,74,Cloudy,Saturday,January,No Events,53,0.78,Day,Yes
+2022-01-01,15:00,Jubilee Hills,1141,21,69,Sunny,Saturday,January,No Events,59,0.84,Day,Yes
+2022-01-01,15:15,Kukatpally,1192,30,70,Cloudy,Saturday,January,No Events,53,0.82,Day,Yes
+2022-01-01,15:30,Kondapur,1208,25,58,Fog,Saturday,January,Sport Event,53,0.81,Day,Yes
+2022-01-01,15:45,LB Nagar,1161,30,62,Sunny,Saturday,January,Festival,54,0.77,Day,Yes
+2022-01-01,16:00,Kukatpally,1244,22,75,Clear,Saturday,January,No Events,51,0.67,Day,Yes
+2022-01-01,16:15,Madhapur,1051,29,69,Clear,Saturday,January,No Events,52,0.69,Day,Yes
+2022-01-01,16:30,Mehdipatnam,1155,21,62,Rainy,Saturday,January,No Events,65,0.84,Day,Yes
+2022-01-01,16:45,Kondapur,1221,30,69,Clear,Saturday,January,No Events,62,0.82,Day,Yes
+2022-01-01,17:00,Miyapur,1105,28,75,Cloudy,Saturday,January,No Events,56,0.71,Day,Yes
+2022-01-01,17:15,Hitech City,1198,20,72,Cloudy,Saturday,January,No Events,63,0.73,Day,Yes
+2022-01-01,17:30,LB Nagar,1074,23,63,Clear,Saturday,January,No Events,54,0.67,Day,Yes
+2022-01-01,17:45,Jubilee Hills,1180,24,61,Fog,Saturday,January,No Events,50,0.66,Day,Yes
+2022-01-01,18:00,Tolichowki,1238,22,68,Rainy,Saturday,January,No Events,51,0.83,Night,Yes
+2022-01-01,18:15,Kondapur,1092,22,72,Sunny,Saturday,January,No Events,65,0.84,Night,Yes
+2022-01-01,18:30,Ameerpet,1184,20,66,Clear,Saturday,January,No Events,55,0.72,Night,Yes
+2022-01-01,18:45,Begumpet,1226,26,73,Fog,Saturday,January,No Events,50,0.68,Night,Yes
+2022-01-01,19:00,Jubilee Hills,1097,23,58,Rainy,Saturday,January,No Events,50,0.67,Night,Yes
+2022-01-01,19:15,Jubilee Hills,1215,20,58,Cloudy,Saturday,January,Festival,52,0.75,Night,Yes
+2022-01-01,19:30,Madhapur,1243,20,57,Fog,Saturday,January,No Events,53,0.84,Night,Yes
+2022-01-01,19:45,Begumpet,1098,30,55,Cloudy,Saturday,January,No Events,60,0.79,Night,Yes
+2022-01-01,20:00,Hitech City,1117,30,73,Sunny,Saturday,January,No Events,60,0.66,Night,Yes
+2022-01-01,20:15,Jubilee Hills,1099,20,69,Clear,Saturday,January,No Events,53,0.71,Night,Yes
+2022-01-01,20:30,Gachibowli,1173,20,72,Sunny,Saturday,January,No Events,59,0.82,Night,Yes
+2022-01-01,20:45,Jubilee Hills,1142,30,58,Cloudy,Saturday,January,No Events,54,0.66,Night,Yes
+2022-01-01,21:00,Koti,1170,26,56,Sunny,Saturday,January,No Events,60,0.72,Night,Yes
+2022-01-01,21:15,Koti,1093,28,71,Cloudy,Saturday,January,No Events,50,0.68,Night,Yes
+2022-01-01,21:30,Banjara Hills,1092,25,64,Fog,Saturday,January,No Events,51,0.71,Night,Yes
+2022-01-01,21:45,Jubilee Hills,1176,21,65,Sunny,Saturday,January,No Events,65,0.67,Night,Yes
+2022-01-01,22:00,Madhapur,1077,23,64,Clear,Saturday,January,No Events,61,0.83,Night,Yes
+2022-01-01,22:15,Miyapur,1177,25,62,Fog,Saturday,January,No Events,64,0.73,Night,Yes
+2022-01-01,22:30,Jubilee Hills,1167,26,75,Rainy,Saturday,January,No Events,64,0.83,Night,Yes
+2022-01-01,22:45,Koti,1061,26,73,Rainy,Saturday,January,Festival,65,0.68,Night,Yes
+2022-01-01,23:00,Ameerpet,1094,25,68,Cloudy,Saturday,January,No Events,51,0.75,Night,Yes
+2022-01-01,23:15,Jubilee Hills,1191,21,65,Sunny,Saturday,January,No Events,61,0.71,Night,Yes
+2022-01-01,23:30,Begumpet,1231,30,75,Clear,Saturday,January,Festival,64,0.7,Night,Yes
+2022-01-01,23:45,Gachibowli,1189,20,64,Fog,Saturday,January,No Events,55,0.67,Night,Yes
+2022-01-02,00:00,Tolichowki,1128,27,66,Rainy,Sunday,January,No Events,62,0.81,Night,No
+2022-01-02,00:15,Jubilee Hills,1190,25,74,Cloudy,Sunday,January,No Events,64,0.82,Night,No
+2022-01-02,00:30,Madhapur,1168,23,63,Rainy,Sunday,January,No Events,59,0.7,Night,No
+2022-01-02,00:45,Kukatpally,1169,20,62,Cloudy,Sunday,January,No Events,56,0.84,Night,No
+2022-01-02,01:00,Hitech City,1111,24,57,Fog,Sunday,January,Parade,60,0.85,Night,No
+2022-01-02,01:15,Kondapur,1091,20,72,Clear,Sunday,January,No Events,61,0.84,Night,No
+2022-01-02,01:30,Miyapur,1134,20,75,Rainy,Sunday,January,No Events,65,0.84,Night,No
+2022-01-02,01:45,Kukatpally,1243,21,75,Clear,Sunday,January,No Events,55,0.73,Night,No
+2022-01-02,02:00,Ameerpet,1081,22,73,Sunny,Sunday,January,No Events,57,0.71,Night,No
+2022-01-02,02:15,Miyapur,1137,26,57,Clear,Sunday,January,No Events,65,0.82,Night,No
+2022-01-02,02:30,Begumpet,1158,26,71,Sunny,Sunday,January,No Events,59,0.73,Night,No
+2022-01-02,02:45,Koti,1053,20,70,Sunny,Sunday,January,No Events,61,0.75,Night,No
+2022-01-02,03:00,Begumpet,1172,23,61,Rainy,Sunday,January,No Events,64,0.7,Night,No
+2022-01-02,03:15,Mehdipatnam,1139,24,55,Fog,Sunday,January,No Events,56,0.71,Night,No
+2022-01-02,03:30,Gachibowli,1092,21,58,Fog,Sunday,January,No Events,50,0.81,Night,No
+2022-01-02,03:45,Secunderabad,1057,21,59,Fog,Sunday,January,No Events,56,0.82,Night,No
+2022-01-02,04:00,Hitech City,1190,27,69,Fog,Sunday,January,Parade,58,0.66,Night,No
+2022-01-02,04:15,Mehdipatnam,1173,28,66,Cloudy,Sunday,January,No Events,61,0.8,Night,No
+2022-01-02,04:30,Mehdipatnam,1133,25,69,Rainy,Sunday,January,No Events,62,0.67,Night,No
+2022-01-02,04:45,Miyapur,1089,30,58,Sunny,Sunday,January,No Events,54,0.78,Night,No
+2022-01-02,05:00,Kukatpally,1079,23,74,Rainy,Sunday,January,No Events,64,0.82,Night,No
+2022-01-02,05:15,Tolichowki,1113,24,68,Sunny,Sunday,January,No Events,56,0.77,Night,No
+2022-01-02,05:30,Ameerpet,1116,20,70,Fog,Sunday,January,Sport Event,53,0.83,Night,No
+2022-01-02,05:45,Miyapur,1104,25,65,Sunny,Sunday,January,No Events,56,0.7,Night,No
+2022-01-02,06:00,Secunderabad,1103,23,70,Cloudy,Sunday,January,No Events,56,0.8,Day,No
+2022-01-02,06:15,Gachibowli,1129,29,71,Cloudy,Sunday,January,Sport Event,61,0.66,Day,No
+2022-01-02,06:30,LB Nagar,1210,22,66,Sunny,Sunday,January,No Events,64,0.75,Day,No
+2022-01-02,06:45,Jubilee Hills,1175,25,69,Cloudy,Sunday,January,No Events,56,0.8,Day,No
+2022-01-02,07:00,Madhapur,1237,25,66,Cloudy,Sunday,January,No Events,61,0.81,Day,No
+2022-01-02,07:15,Ameerpet,1179,25,65,Cloudy,Sunday,January,No Events,55,0.66,Day,No
+2022-01-02,07:30,Kondapur,1148,27,68,Fog,Sunday,January,No Events,50,0.81,Day,No
+2022-01-02,07:45,Kondapur,1218,23,66,Cloudy,Sunday,January,No Events,51,0.81,Day,No
+2022-01-02,08:00,Secunderabad,1221,27,66,Cloudy,Sunday,January,No Events,50,0.65,Day,No
+2022-01-02,08:15,Hitech City,1244,28,63,Sunny,Sunday,January,No Events,56,0.66,Day,No
+2022-01-02,08:30,Banjara Hills,1214,22,73,Clear,Sunday,January,No Events,62,0.71,Day,No
+2022-01-02,08:45,Miyapur,1059,25,73,Rainy,Sunday,January,Sport Event,50,0.7,Day,No
+2022-01-02,09:00,Secunderabad,1250,27,59,Cloudy,Sunday,January,No Events,60,0.78,Day,No
+2022-01-02,09:15,Kukatpally,1159,28,56,Sunny,Sunday,January,No Events,64,0.79,Day,No
+2022-01-02,09:30,Koti,1161,27,63,Fog,Sunday,January,No Events,65,0.65,Day,No
+2022-01-02,09:45,Mehdipatnam,1186,22,72,Sunny,Sunday,January,Concert,64,0.84,Day,No
+2022-01-02,10:00,Koti,1050,26,66,Cloudy,Sunday,January,Concert,61,0.82,Day,No
+2022-01-02,10:15,Ameerpet,1211,29,59,Sunny,Sunday,January,No Events,65,0.75,Day,No
+2022-01-02,10:30,Kukatpally,1228,23,74,Sunny,Sunday,January,No Events,60,0.67,Day,No
+2022-01-02,10:45,Begumpet,1051,28,58,Cloudy,Sunday,January,No Events,52,0.74,Day,No
+2022-01-02,11:00,Begumpet,1193,27,56,Sunny,Sunday,January,Festival,55,0.78,Day,No
+2022-01-02,11:15,Miyapur,1227,30,56,Cloudy,Sunday,January,Concert,65,0.68,Day,No
+2022-01-02,11:30,Ameerpet,1139,21,75,Cloudy,Sunday,January,No Events,50,0.67,Day,No
+2022-01-02,11:45,Koti,1143,25,68,Sunny,Sunday,January,Festival,63,0.8,Day,No
+2022-01-02,12:00,Hitech City,1197,20,66,Sunny,Sunday,January,No Events,62,0.78,Day,No
+2022-01-02,12:15,Begumpet,1098,22,65,Cloudy,Sunday,January,No Events,50,0.83,Day,No
+2022-01-02,12:30,Kukatpally,1081,25,67,Clear,Sunday,January,Festival,59,0.85,Day,No
+2022-01-02,12:45,Miyapur,1081,23,61,Sunny,Sunday,January,No Events,50,0.7,Day,No
+2022-01-02,13:00,Jubilee Hills,1138,24,62,Fog,Sunday,January,Festival,57,0.78,Day,No
+2022-01-02,13:15,Kondapur,1082,28,57,Clear,Sunday,January,No Events,56,0.83,Day,No
+2022-01-02,13:30,Tolichowki,1229,20,66,Clear,Sunday,January,No Events,63,0.81,Day,No
+2022-01-02,13:45,Secunderabad,1219,30,56,Cloudy,Sunday,January,No Events,58,0.72,Day,No
+2022-01-02,14:00,Kukatpally,1069,23,55,Rainy,Sunday,January,Sport Event,55,0.84,Day,No
+2022-01-02,14:15,Tolichowki,1105,24,69,Fog,Sunday,January,No Events,57,0.71,Day,No
+2022-01-02,14:30,Tolichowki,1228,22,72,Fog,Sunday,January,No Events,61,0.68,Day,No
+2022-01-02,14:45,Koti,1114,27,75,Rainy,Sunday,January,Concert,57,0.79,Day,No
+2022-01-02,15:00,Hitech City,1242,25,58,Sunny,Sunday,January,No Events,62,0.69,Day,No
+2022-01-02,15:15,Tolichowki,1153,29,55,Sunny,Sunday,January,Parade,54,0.72,Day,No
+2022-01-02,15:30,Ameerpet,1116,26,55,Clear,Sunday,January,No Events,53,0.68,Day,No
+2022-01-02,15:45,LB Nagar,1142,28,72,Rainy,Sunday,January,No Events,62,0.65,Day,No
+2022-01-02,16:00,Tolichowki,1247,21,67,Rainy,Sunday,January,No Events,62,0.67,Day,No
+2022-01-02,16:15,Banjara Hills,1230,28,70,Sunny,Sunday,January,No Events,59,0.85,Day,No
+2022-01-02,16:30,Madhapur,1072,27,66,Sunny,Sunday,January,No Events,56,0.81,Day,No
+2022-01-02,16:45,Secunderabad,1242,22,65,Fog,Sunday,January,No Events,64,0.79,Day,No
+2022-01-02,17:00,Tolichowki,1093,29,70,Cloudy,Sunday,January,Parade,52,0.66,Day,No
+2022-01-02,17:15,Begumpet,1097,20,73,Rainy,Sunday,January,Festival,65,0.79,Day,No
+2022-01-02,17:30,Mehdipatnam,1125,27,75,Rainy,Sunday,January,No Events,50,0.8,Day,No
+2022-01-02,17:45,Miyapur,1147,28,69,Cloudy,Sunday,January,No Events,61,0.65,Day,No
+2022-01-02,18:00,Madhapur,1058,26,69,Clear,Sunday,January,No Events,57,0.76,Night,No
+2022-01-02,18:15,Madhapur,1201,30,67,Rainy,Sunday,January,No Events,59,0.82,Night,No
+2022-01-02,18:30,Hitech City,1236,23,58,Sunny,Sunday,January,No Events,53,0.77,Night,No
+2022-01-02,18:45,Jubilee Hills,1153,29,60,Clear,Sunday,January,No Events,55,0.71,Night,No
+2022-01-02,19:00,Madhapur,1209,27,71,Rainy,Sunday,January,Sport Event,56,0.66,Night,No
+2022-01-02,19:15,Kukatpally,1228,25,70,Rainy,Sunday,January,No Events,56,0.76,Night,No
+2022-01-02,19:30,LB Nagar,1077,23,64,Rainy,Sunday,January,No Events,50,0.73,Night,No
+2022-01-02,19:45,LB Nagar,1071,28,62,Fog,Sunday,January,Sport Event,65,0.81,Night,No
+2022-01-02,20:00,Tolichowki,1109,26,69,Fog,Sunday,January,No Events,60,0.76,Night,No
+2022-01-02,20:15,Gachibowli,1212,26,63,Clear,Sunday,January,No Events,65,0.7,Night,No
+2022-01-02,20:30,LB Nagar,1246,29,68,Fog,Sunday,January,No Events,63,0.8,Night,No
+2022-01-02,20:45,Madhapur,1133,28,63,Fog,Sunday,January,No Events,57,0.76,Night,No
+2022-01-02,21:00,Begumpet,1137,21,68,Cloudy,Sunday,January,No Events,63,0.66,Night,No
+2022-01-02,21:15,Hitech City,1241,24,74,Fog,Sunday,January,No Events,63,0.75,Night,No
+2022-01-02,21:30,Gachibowli,1088,23,62,Rainy,Sunday,January,No Events,57,0.71,Night,No
+2022-01-02,21:45,Madhapur,1220,24,61,Cloudy,Sunday,January,No Events,65,0.85,Night,No
+2022-01-02,22:00,Jubilee Hills,1196,29,55,Clear,Sunday,January,No Events,59,0.78,Night,No
+2022-01-02,22:15,Hitech City,1146,24,58,Fog,Sunday,January,No Events,59,0.76,Night,No
+2022-01-02,22:30,Jubilee Hills,1230,26,67,Rainy,Sunday,January,Sport Event,60,0.79,Night,No
+2022-01-02,22:45,Koti,1161,24,74,Sunny,Sunday,January,No Events,58,0.7,Night,No
+2022-01-02,23:00,Hitech City,1195,23,67,Sunny,Sunday,January,No Events,50,0.72,Night,No
+2022-01-02,23:15,Hitech City,1077,24,59,Cloudy,Sunday,January,No Events,51,0.67,Night,No
+2022-01-02,23:30,Banjara Hills,1206,25,74,Sunny,Sunday,January,No Events,51,0.77,Night,No
+2022-01-02,23:45,Mehdipatnam,1242,22,70,Sunny,Sunday,January,No Events,61,0.66,Night,No
+2022-01-03,00:00,Begumpet,1060,29,62,Rainy,Monday,January,No Events,50,0.8,Night,No
+2022-01-03,00:15,Secunderabad,1204,23,61,Sunny,Monday,January,No Events,52,0.79,Night,No
+2022-01-03,00:30,Kukatpally,1083,27,55,Sunny,Monday,January,No Events,52,0.71,Night,No
+2022-01-03,00:45,Hitech City,1069,24,64,Cloudy,Monday,January,No Events,59,0.72,Night,No
+2022-01-03,01:00,Miyapur,1166,22,66,Sunny,Monday,January,No Events,51,0.68,Night,No
+2022-01-03,01:15,Secunderabad,1057,25,55,Cloudy,Monday,January,No Events,57,0.79,Night,No
+2022-01-03,01:30,Ameerpet,1211,27,68,Cloudy,Monday,January,No Events,61,0.75,Night,No
+2022-01-03,01:45,LB Nagar,1147,22,70,Sunny,Monday,January,Sport Event,62,0.84,Night,No
